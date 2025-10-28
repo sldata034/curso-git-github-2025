@@ -2,3 +2,6 @@ Este arquivo contém informações secundárias para Git
 
 Comando 1
 Comando 2
+
+# Comandos mais genéricos
+- Comandos estranhos
