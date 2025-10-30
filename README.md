@@ -1,6 +1,5 @@
-\#Curso TMW Git \& GitHub 2025
-
-
+# Curso TMW Git \& GitHub 2025
+samara_lacerda@hotmail.com
 
 Um curso para iniciantes aprenderem a trabalhar com versionamento de código e repositórios remotos com GitHub.
 
